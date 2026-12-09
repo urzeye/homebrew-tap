@@ -5,14 +5,10 @@ Official [Homebrew](https://brew.sh) tap for CLI tools and applications maintain
 ## Usage
 
 ```bash
-brew tap urzeye/tap
-```
-
-Or install a package directly:
-
-```bash
 brew install urzeye/tap/<name>
 ```
+
+> On Homebrew 6+, if prompted about an untrusted third-party tap, run `brew trust urzeye/tap` once first.
 
 ## Available Packages
 
